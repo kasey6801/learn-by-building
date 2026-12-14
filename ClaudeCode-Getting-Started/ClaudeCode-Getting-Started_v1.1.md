@@ -1,4 +1,7 @@
 # Claude Code: Project Process Guide
+
+> **Superseded (2026-12-13).** This version tells you to create a classic personal access token and keep it in `.env`. Do not follow those steps. Use [v1.3](ClaudeCode-Getting-Started_v1.3.md), which uses the GitHub CLI (`gh`) login instead. The `/new-project` install addresses in this version also no longer work; v1.3 has the current ones.
+
 ### A structured development process for AI-assisted software projects using VS Code and Claude Code
 
 **Version:** 1.1  
